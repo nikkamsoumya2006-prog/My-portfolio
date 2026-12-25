@@ -1,0 +1,21 @@
+h1{
+    color:chocolate;
+    text-align: center;
+}
+p{
+    color: rgb(22, 9, 9);
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+ol,ul{
+    list-style-position: inside;
+    text-align: center;
+}
+button{
+    background-color: aquamarine;
+    color: black;
+    display: block;
+    margin: 20px auto;
+}
