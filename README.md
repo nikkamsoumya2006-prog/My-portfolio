@@ -4,4 +4,5 @@ My personal portfolio website built with HTML and External CSS
 BCA Student |Frontend Developer
 # My Projects
 - Portfolio Website -> My personal website made with HTML and External CSS
-- To-Do App -> Coming Soon
+- To-Do App-> Manage daily tasks
+- Calculator-> Perform basic arithmetic operations 
